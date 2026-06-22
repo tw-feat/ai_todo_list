@@ -1,0 +1,143 @@
+<svg width="1500" height="1080" viewBox="0 0 1500 1080" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="18" stdDeviation="16" flood-color="#000000" flood-opacity="0.55"/>
+    </filter>
+    <clipPath id="phoneClip">
+      <rect x="0" y="0" width="520" height="900" rx="48"/>
+    </clipPath>
+    <style>
+      .bg { fill:#050507; }
+      .panel { fill:#0A0A0D; stroke:#24242A; stroke-width:4; }
+      .ivory { fill:#F6F0E6; }
+      .red { fill:#F0072D; }
+      .yellow { fill:#FFC400; }
+      .teal { fill:#00CDB5; }
+      .muted { fill:#8F8F96; }
+      .white { fill:#FFFFFF; }
+      .black { fill:#050507; }
+      .title { font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Heiti SC",sans-serif; font-weight:900; letter-spacing:-1px; }
+      .body { font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Heiti SC",sans-serif; font-weight:800; }
+      .small { font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Heiti SC",sans-serif; font-weight:800; }
+    </style>
+  </defs>
+
+  <rect width="1500" height="1080" class="bg"/>
+  <polygon points="880,0 1500,0 1500,420 1220,1080 790,1080" fill="#4B0011" opacity="0.72"/>
+  <text x="70" y="86" class="title white" font-size="44">合并入口方案 2：放进任务流</text>
+  <text x="72" y="130" class="body muted" font-size="22">把“快速新增 + AI 生成”做成任务列表里的 Command Card，不再固定底部。</text>
+
+  <!-- Phone D -->
+  <g transform="translate(120,170)" filter="url(#shadow)">
+    <rect width="520" height="900" rx="48" class="panel"/>
+    <g clip-path="url(#phoneClip)">
+      <rect width="520" height="900" fill="#07070A"/>
+      <polygon points="310,0 520,0 520,310 414,310" fill="#5B0016" opacity="0.75"/>
+      <text x="36" y="78" class="title white" font-size="60">日常</text>
+      <text x="38" y="113" class="body muted" font-size="20">6月21日 星期日</text>
+      <rect x="330" y="54" width="112" height="42" rx="21" fill="#17171B"/>
+      <text x="354" y="82" class="body yellow" font-size="20">1 / 4</text>
+
+      <rect x="34" y="145" width="452" height="92" rx="22" class="ivory"/>
+      <text x="58" y="181" class="title black" font-size="24">当前进展</text>
+      <text x="58" y="212" class="body muted" font-size="18">完成率 25% · 今天还有 3 项</text>
+
+      <text x="34" y="285" class="title red" font-size="30">未完成</text>
+
+      <!-- Inline command before pending -->
+      <g transform="translate(34,308)">
+        <polygon points="0,14 452,0 452,122 22,122 0,100" class="ivory" stroke="#050507" stroke-width="4"/>
+        <text x="24" y="44" class="title black" font-size="23">COMMAND</text>
+        <text x="158" y="44" class="body muted" font-size="16">先规划，再开工</text>
+        <rect x="24" y="60" width="270" height="44" rx="13" fill="#050507"/>
+        <text x="45" y="88" class="body white" font-size="17">输入后新增任务…</text>
+        <rect x="305" y="60" width="124" height="44" rx="13" class="red"/>
+        <text x="329" y="88" class="title white" font-size="18">✨ AI 生成</text>
+      </g>
+
+      <g transform="translate(34,454)">
+        <rect width="452" height="102" rx="18" class="ivory"/>
+        <circle cx="38" cy="51" r="17" stroke="#050507" stroke-width="4"/>
+        <text x="78" y="48" class="title black" font-size="25">工作</text>
+        <text x="78" y="79" class="body muted" font-size="18">普通 · 中等 · 25 分钟</text>
+        <text x="392" y="49" class="title red" font-size="26">+6</text>
+      </g>
+      <g transform="translate(34,576)">
+        <rect width="452" height="102" rx="18" class="ivory"/>
+        <circle cx="38" cy="51" r="17" stroke="#050507" stroke-width="4"/>
+        <text x="78" y="48" class="title black" font-size="25">洗衣服</text>
+        <text x="78" y="79" class="body muted" font-size="18">普通 · 简单 · 15 分钟</text>
+        <text x="392" y="49" class="title red" font-size="26">+4</text>
+      </g>
+
+      <rect x="34" y="820" width="452" height="56" rx="28" fill="#16161B"/>
+      <text x="96" y="856" class="body white" font-size="16">日常</text>
+      <text x="198" y="856" class="body muted" font-size="16">大事件</text>
+      <text x="324" y="856" class="body muted" font-size="16">成长</text>
+      <text x="424" y="856" class="body muted" font-size="16">设置</text>
+    </g>
+    <text x="0" y="948" class="title white" font-size="30">D. 放在未完成任务前</text>
+    <text x="0" y="984" class="body muted" font-size="19">入口最明显，适合“每天先生成/新增再做任务”。</text>
+    <text x="0" y="1014" class="body yellow" font-size="18">缺点：如果任务很多，入口会把首个任务往下推。</text>
+  </g>
+
+  <!-- Phone E -->
+  <g transform="translate(860,170)" filter="url(#shadow)">
+    <rect width="520" height="900" rx="48" class="panel"/>
+    <g clip-path="url(#phoneClip)">
+      <rect width="520" height="900" fill="#07070A"/>
+      <polygon points="308,0 520,0 520,320 414,320" fill="#5B0016" opacity="0.75"/>
+      <text x="36" y="78" class="title white" font-size="60">日常</text>
+      <text x="38" y="113" class="body muted" font-size="20">6月21日 星期日</text>
+      <rect x="34" y="145" width="452" height="92" rx="22" class="ivory"/>
+      <text x="58" y="181" class="title black" font-size="24">当前进展</text>
+      <text x="58" y="212" class="body muted" font-size="18">完成率 25% · 今天还有 3 项</text>
+
+      <text x="34" y="285" class="title red" font-size="30">未完成</text>
+      <g transform="translate(34,310)">
+        <rect width="452" height="102" rx="18" class="ivory"/>
+        <circle cx="38" cy="51" r="17" stroke="#050507" stroke-width="4"/>
+        <text x="78" y="48" class="title black" font-size="25">工作</text>
+        <text x="78" y="79" class="body muted" font-size="18">普通 · 中等 · 25 分钟</text>
+        <text x="392" y="49" class="title red" font-size="26">+6</text>
+      </g>
+      <g transform="translate(34,432)">
+        <rect width="452" height="102" rx="18" class="ivory"/>
+        <circle cx="38" cy="51" r="17" stroke="#050507" stroke-width="4"/>
+        <text x="78" y="48" class="title black" font-size="25">洗衣服</text>
+        <text x="78" y="79" class="body muted" font-size="18">普通 · 简单 · 15 分钟</text>
+        <text x="392" y="49" class="title red" font-size="26">+4</text>
+      </g>
+
+      <!-- Inline command between pending and completed -->
+      <g transform="translate(34,562)">
+        <polygon points="16,0 452,0 434,106 0,106" fill="#111115" stroke="#F0072D" stroke-width="5"/>
+        <polygon points="28,16 275,16 264,90 16,90" class="ivory"/>
+        <text x="42" y="48" class="title black" font-size="21">补充行动</text>
+        <text x="42" y="76" class="body muted" font-size="16">快速新增 / 整理</text>
+        <polygon points="292,16 428,16 416,90 280,90" class="red"/>
+        <text x="317" y="58" class="title white" font-size="20">✨ 生成</text>
+      </g>
+
+      <text x="34" y="716" class="title teal" font-size="28">已完成</text>
+      <g transform="translate(34,740)">
+        <rect width="452" height="88" rx="18" class="ivory" opacity="0.82"/>
+        <circle cx="38" cy="44" r="17" class="teal"/>
+        <text x="29" y="53" class="title white" font-size="24">✓</text>
+        <text x="78" y="43" class="title black" font-size="23" opacity="0.55">11111</text>
+        <text x="78" y="70" class="body muted" font-size="16">普通 · 中等 · 25 分钟</text>
+      </g>
+
+      <rect x="34" y="820" width="452" height="56" rx="28" fill="#16161B"/>
+      <text x="96" y="856" class="body white" font-size="16">日常</text>
+      <text x="198" y="856" class="body muted" font-size="16">大事件</text>
+      <text x="324" y="856" class="body muted" font-size="16">成长</text>
+      <text x="424" y="856" class="body muted" font-size="16">设置</text>
+    </g>
+    <text x="0" y="948" class="title white" font-size="30">E. 未完成后 / 已完成前</text>
+    <text x="0" y="984" class="body muted" font-size="19">先看到任务，入口像“补充行动”，不打断主列表。</text>
+    <text x="0" y="1014" class="body yellow" font-size="18">缺点：任务多时需要滚动才能看到入口。</text>
+  </g>
+
+  <text x="70" y="1050" class="body yellow" font-size="24">我的倾向：如果保留任务优先，选 E；如果希望每天先规划，选 D。</text>
+</svg>

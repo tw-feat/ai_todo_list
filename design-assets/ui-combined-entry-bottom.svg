@@ -1,0 +1,183 @@
+<svg width="1600" height="1100" viewBox="0 0 1600 1100" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="18" stdDeviation="16" flood-color="#000000" flood-opacity="0.55"/>
+    </filter>
+    <filter id="redShadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="7" dy="7" stdDeviation="0" flood-color="#E71D36" flood-opacity="0.7"/>
+    </filter>
+    <clipPath id="phoneClip">
+      <rect x="0" y="0" width="438" height="900" rx="44"/>
+    </clipPath>
+    <style>
+      .bg { fill:#050507; }
+      .panel { fill:#0A0A0D; stroke:#24242A; stroke-width:4; }
+      .ivory { fill:#F6F0E6; }
+      .red { fill:#F0072D; }
+      .yellow { fill:#FFC400; }
+      .teal { fill:#00CDB5; }
+      .muted { fill:#8F8F96; }
+      .white { fill:#FFFFFF; }
+      .black { fill:#050507; }
+      .title { font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Heiti SC",sans-serif; font-weight:900; letter-spacing:-1px; }
+      .body { font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Heiti SC",sans-serif; font-weight:800; }
+      .small { font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Heiti SC",sans-serif; font-weight:800; }
+      .mono { font-family:SFMono-Regular,Menlo,monospace; font-weight:900; }
+    </style>
+  </defs>
+
+  <rect width="1600" height="1100" class="bg"/>
+  <polygon points="980,0 1600,0 1600,360 1170,1100 860,1100" fill="#4B0011" opacity="0.72"/>
+  <text x="70" y="86" class="title white" font-size="44">合并入口方案 1：固定在底部</text>
+  <text x="72" y="130" class="body muted" font-size="22">把“快速新增”和“帮我生成今天的行动”合成一个 Command Dock，始终贴在底部。</text>
+
+  <!-- Phone 1 -->
+  <g transform="translate(70,170)" filter="url(#shadow)">
+    <rect width="438" height="900" rx="44" class="panel"/>
+    <g clip-path="url(#phoneClip)">
+      <rect width="438" height="900" fill="#07070A"/>
+      <polygon points="260,0 438,0 438,260 350,260" fill="#5B0016" opacity="0.75"/>
+      <text x="32" y="74" class="title white" font-size="54">日常</text>
+      <text x="34" y="106" class="body muted" font-size="18">6月21日 星期日</text>
+      <rect x="260" y="52" width="82" height="38" rx="19" fill="#17171B"/>
+      <text x="282" y="77" class="body yellow" font-size="20">LV.2</text>
+
+      <rect x="30" y="142" width="378" height="96" rx="22" class="ivory"/>
+      <text x="52" y="178" class="title black" font-size="24">当前进展</text>
+      <text x="52" y="210" class="body muted" font-size="18">完成 1/4 · 今天还可冲刺</text>
+      <rect x="52" y="224" width="310" height="7" rx="4" fill="#D2CCC1"/>
+      <rect x="52" y="224" width="78" height="7" rx="4" class="red"/>
+
+      <text x="32" y="290" class="title white" font-size="28">未完成</text>
+      <g transform="translate(30,314)">
+        <rect width="378" height="102" rx="18" class="ivory"/>
+        <circle cx="37" cy="51" r="16" stroke="#050507" stroke-width="4"/>
+        <text x="72" y="48" class="title black" font-size="24">工作</text>
+        <text x="72" y="78" class="body muted" font-size="17">普通 · 中等 · 25 分钟</text>
+        <text x="326" y="49" class="title red" font-size="25">+6</text>
+      </g>
+      <g transform="translate(30,435)">
+        <rect width="378" height="102" rx="18" class="ivory"/>
+        <circle cx="37" cy="51" r="16" stroke="#050507" stroke-width="4"/>
+        <text x="72" y="48" class="title black" font-size="24">洗衣服</text>
+        <text x="72" y="78" class="body muted" font-size="17">普通 · 简单 · 15 分钟</text>
+        <text x="326" y="49" class="title red" font-size="25">+4</text>
+      </g>
+
+      <!-- Variant A dock -->
+      <g transform="translate(20,635)">
+        <polygon points="0,18 398,0 398,190 22,190 0,166" fill="#F6F0E6" stroke="#050507" stroke-width="4"/>
+        <text x="22" y="43" class="title black" font-size="22">COMMAND</text>
+        <text x="143" y="43" class="body muted" font-size="16">文本 / AI 整理</text>
+        <rect x="22" y="62" width="354" height="54" rx="15" fill="#050507"/>
+        <text x="45" y="96" class="body white" font-size="19">输入一个行动，交给 AI 整理…</text>
+        <circle cx="345" cy="89" r="21" class="yellow"/>
+        <text x="336" y="98" class="title black" font-size="28">+</text>
+        <rect x="22" y="129" width="354" height="48" rx="14" class="red"/>
+        <text x="85" y="160" class="title white" font-size="22">✨ 帮我生成今天的行动</text>
+      </g>
+      <rect x="32" y="844" width="374" height="54" rx="27" fill="#16161B"/>
+      <text x="78" y="878" class="body white" font-size="15">日常</text>
+      <text x="158" y="878" class="body muted" font-size="15">大事件</text>
+      <text x="258" y="878" class="body muted" font-size="15">成长</text>
+      <text x="345" y="878" class="body muted" font-size="15">设置</text>
+    </g>
+    <text x="0" y="948" class="title white" font-size="28">A. 底部 Command 卡</text>
+    <text x="0" y="982" class="body muted" font-size="18">最清楚，但占高度最多；适合核心入口。</text>
+  </g>
+
+  <!-- Phone 2 -->
+  <g transform="translate(580,170)" filter="url(#shadow)">
+    <rect width="438" height="900" rx="44" class="panel"/>
+    <g clip-path="url(#phoneClip)">
+      <rect width="438" height="900" fill="#07070A"/>
+      <polygon points="260,0 438,0 438,300 342,300" fill="#5B0016" opacity="0.75"/>
+      <text x="32" y="74" class="title white" font-size="54">日常</text>
+      <text x="34" y="106" class="body muted" font-size="18">6月21日 星期日</text>
+      <text x="32" y="160" class="title red" font-size="26">今日任务</text>
+
+      <g transform="translate(30,185)">
+        <rect width="378" height="102" rx="18" class="ivory"/>
+        <circle cx="37" cy="51" r="16" stroke="#050507" stroke-width="4"/>
+        <text x="72" y="48" class="title black" font-size="24">工作</text>
+        <text x="72" y="78" class="body muted" font-size="17">普通 · 中等 · 25 分钟</text>
+        <text x="326" y="49" class="title red" font-size="25">+6</text>
+      </g>
+      <g transform="translate(30,306)">
+        <rect width="378" height="102" rx="18" class="ivory"/>
+        <circle cx="37" cy="51" r="16" stroke="#050507" stroke-width="4"/>
+        <text x="72" y="48" class="title black" font-size="24">洗衣服</text>
+        <text x="72" y="78" class="body muted" font-size="17">普通 · 简单 · 15 分钟</text>
+        <text x="326" y="49" class="title red" font-size="25">+4</text>
+      </g>
+
+      <!-- Variant B dock -->
+      <g transform="translate(20,664)">
+        <polygon points="18,0 398,0 380,84 0,84" class="red"/>
+        <polygon points="26,12 258,12 247,72 16,72" fill="#050507"/>
+        <text x="42" y="49" class="body white" font-size="19">快速输入</text>
+        <circle cx="291" cy="42" r="25" class="yellow"/>
+        <text x="281" y="52" class="title black" font-size="30">+</text>
+        <polygon points="324,12 384,12 372,72 312,72" fill="#F6F0E6"/>
+        <text x="333" y="50" class="title red" font-size="24">AI</text>
+      </g>
+      <rect x="32" y="844" width="374" height="54" rx="27" fill="#16161B"/>
+      <text x="78" y="878" class="body white" font-size="15">日常</text>
+      <text x="158" y="878" class="body muted" font-size="15">大事件</text>
+      <text x="258" y="878" class="body muted" font-size="15">成长</text>
+      <text x="345" y="878" class="body muted" font-size="15">设置</text>
+    </g>
+    <text x="0" y="948" class="title white" font-size="28">B. P5 斜切指令条</text>
+    <text x="0" y="982" class="body muted" font-size="18">最像 P5，压缩，但说明性弱一点。</text>
+  </g>
+
+  <!-- Phone 3 -->
+  <g transform="translate(1090,170)" filter="url(#shadow)">
+    <rect width="438" height="900" rx="44" class="panel"/>
+    <g clip-path="url(#phoneClip)">
+      <rect width="438" height="900" fill="#07070A"/>
+      <polygon points="248,0 438,0 438,330 346,330" fill="#5B0016" opacity="0.75"/>
+      <text x="32" y="74" class="title white" font-size="54">日常</text>
+      <text x="34" y="106" class="body muted" font-size="18">6月21日 星期日</text>
+      <rect x="30" y="140" width="378" height="80" rx="18" class="ivory"/>
+      <text x="52" y="173" class="title black" font-size="22">当前进展</text>
+      <text x="52" y="198" class="body muted" font-size="16">1 / 4 完成</text>
+
+      <g transform="translate(30,250)">
+        <rect width="378" height="102" rx="18" class="ivory"/>
+        <circle cx="37" cy="51" r="16" stroke="#050507" stroke-width="4"/>
+        <text x="72" y="48" class="title black" font-size="24">工作</text>
+        <text x="72" y="78" class="body muted" font-size="17">普通 · 中等 · 25 分钟</text>
+        <text x="326" y="49" class="title red" font-size="25">+6</text>
+      </g>
+      <g transform="translate(30,372)">
+        <rect width="378" height="102" rx="18" class="ivory"/>
+        <circle cx="37" cy="51" r="16" class="teal"/>
+        <text x="29" y="60" class="title white" font-size="24">✓</text>
+        <text x="72" y="48" class="title black" font-size="24" opacity="0.55">11111</text>
+        <text x="72" y="78" class="body muted" font-size="17">普通 · 中等 · 25 分钟</text>
+        <text x="326" y="49" class="title red" font-size="25">+6</text>
+      </g>
+
+      <!-- Variant C dock -->
+      <g transform="translate(18,636)">
+        <rect width="402" height="116" rx="28" fill="#141418" stroke="#303039" stroke-width="2"/>
+        <rect x="14" y="14" width="255" height="88" rx="22" class="ivory"/>
+        <text x="36" y="50" class="body muted" font-size="18">要做什么？</text>
+        <text x="36" y="80" class="body black" font-size="20">打字 / AI 整理</text>
+        <rect x="282" y="14" width="106" height="88" rx="22" class="red"/>
+        <text x="315" y="49" class="title white" font-size="20">AI</text>
+        <text x="304" y="78" class="body white" font-size="16">生成</text>
+      </g>
+      <rect x="32" y="844" width="374" height="54" rx="27" fill="#16161B"/>
+      <text x="78" y="878" class="body white" font-size="15">日常</text>
+      <text x="158" y="878" class="body muted" font-size="15">大事件</text>
+      <text x="258" y="878" class="body muted" font-size="15">成长</text>
+      <text x="345" y="878" class="body muted" font-size="15">设置</text>
+    </g>
+    <text x="0" y="948" class="title white" font-size="28">C. 底部迷你 Dock</text>
+    <text x="0" y="982" class="body muted" font-size="18">最省空间，但入口存在感偏弱。</text>
+  </g>
+
+  <text x="70" y="1050" class="body yellow" font-size="24">我的倾向：A 如果核心入口要强；B 如果你最在意 P5 视觉；C 如果你讨厌底部遮挡。</text>
+</svg>
